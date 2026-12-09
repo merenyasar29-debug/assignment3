@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="MVC - study example" id="mvc-study">
+    <mxGraphModel dx="1600" dy="1100" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1860" pageHeight="1460" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="&lt;b&gt;Assignment 3 · Task 2 — MVC study example&lt;/b&gt;&lt;br&gt;&lt;span style=&quot;font-size:13px&quot;&gt;Proposed design for oral practice · not an implemented or submission-ready solution&lt;/span&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=24;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="1300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="app" value="&lt;b&gt;CarApplication&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#f1f5f9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="100" width="260" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="app-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;~ main(): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="app">
+          <mxGeometry x="0" y="30" width="260" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="view" value="&lt;b&gt;CarView&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#eaf2ff;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="285" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="view-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;- controller: CarController&lt;br&gt;- drawPanel: DrawPanel&lt;br&gt;- gasAmount: int&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="view">
+          <mxGeometry x="0" y="30" width="285" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="view-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ CarView(title, controller)&lt;br&gt;- initComponents(title): void&lt;br&gt;+ registerCar(car: Vehicle): void&lt;br&gt;+ getPositionUpdater(): PositionUpdater&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="view">
+          <mxGeometry x="0" y="96" width="285" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="controller" value="&lt;b&gt;CarController&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#fff2dc;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="300" width="280" height="288" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;- model: CarModel&lt;br&gt;- timer: Timer&lt;br&gt;- delay: int&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="controller">
+          <mxGeometry x="0" y="30" width="280" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="controller-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ CarController(model: CarModel)&lt;br&gt;+ startTimer(): void&lt;br&gt;+ gas(amount: int): void&lt;br&gt;+ brake(amount: int): void&lt;br&gt;+ startEngine(): void&lt;br&gt;+ stopEngine(): void&lt;br&gt;+ turnLeft(): void&lt;br&gt;+ turnRight(): void&lt;br&gt;+ setTurboOn(): void&lt;br&gt;+ setTurboOff(): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="controller">
+          <mxGeometry x="0" y="96" width="280" height="192" as="geometry" />
+        </mxCell>
+        <mxCell id="model" value="&lt;b&gt;CarModel&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#e8f5e9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="300" width="320" height="324" as="geometry" />
+        </mxCell>
+        <mxCell id="model-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;- cars: List&amp;lt;Vehicle&amp;gt;&lt;br&gt;- collision: Collision&lt;br&gt;- positionUpdater: PositionUpdater&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="model">
+          <mxGeometry x="0" y="30" width="320" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="model-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ CarModel(maxX: int, maxY: int)&lt;br&gt;+ addCar(car: Vehicle): void&lt;br&gt;+ setPositionUpdater(updater): void&lt;br&gt;+ tick(): void&lt;br&gt;+ gas(amount: double): void&lt;br&gt;+ brake(amount: double): void&lt;br&gt;+ startEngine(): void&lt;br&gt;+ stopEngine(): void&lt;br&gt;+ turnLeft(): void&lt;br&gt;+ turnRight(): void&lt;br&gt;+ setTurboOn(): void&lt;br&gt;+ setTurboOff(): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="model">
+          <mxGeometry x="0" y="96" width="320" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="collision" value="&lt;b&gt;Collision&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#e8f5e9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="300" width="300" height="144" as="geometry" />
+        </mxCell>
+        <mxCell id="collision-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;- maxX: int&lt;br&gt;- maxY: int&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="collision">
+          <mxGeometry x="0" y="30" width="300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="collision-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ Collision(maxX: int, maxY: int)&lt;br&gt;+ checkCollision(car: Vehicle): boolean&lt;br&gt;+ handleCollision(car: Vehicle): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="collision">
+          <mxGeometry x="0" y="78" width="300" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="draw" value="&lt;b&gt;DrawPanel&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#eaf2ff;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="40" y="750" width="300" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="draw-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;- carImages: Map&amp;lt;Vehicle, BufferedImage&amp;gt;&lt;br&gt;- carPositions: Map&amp;lt;Vehicle, Point&amp;gt;&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="draw">
+          <mxGeometry x="0" y="30" width="300" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="draw-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ DrawPanel(x: int, y: int)&lt;br&gt;+ addCar(car: Vehicle): void&lt;br&gt;- loadImage(car: Vehicle): BufferedImage&lt;br&gt;+ updatePosition(car: Vehicle, x: int, y: int): void&lt;br&gt;# paintComponent(g: Graphics): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="draw">
+          <mxGeometry x="0" y="78" width="300" height="102" as="geometry" />
+        </mxCell>
+        <mxCell id="timer" value="&lt;b&gt;TimerListener&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#fff2dc;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="440" y="750" width="280" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="timer-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ actionPerformed(e: ActionEvent): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="timer">
+          <mxGeometry x="0" y="30" width="280" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="updater" value="&lt;span style=&quot;font-size:11px&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;PositionUpdater&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#f5efff;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="830" y="750" width="340" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="updater-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ updatePosition(car: Vehicle, x: int, y: int): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="updater">
+          <mxGeometry x="0" y="42" width="340" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="vehicle" value="&lt;span style=&quot;font-size:11px&quot;&gt;{abstract}&lt;/span&gt;&lt;br&gt;&lt;b&gt;Vehicle&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#e8f5e9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1320" y="750" width="300" height="354" as="geometry" />
+        </mxCell>
+        <mxCell id="vehicle-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;~ x: double&lt;br&gt;~ y: double&lt;br&gt;+ currentSpeed: double&lt;br&gt;+ modelName: String&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="vehicle">
+          <mxGeometry x="0" y="42" width="300" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="vehicle-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ gas(amount: double): void&lt;br&gt;+ brake(amount: double): void&lt;br&gt;+ startEngine(): void&lt;br&gt;+ stopEngine(): void&lt;br&gt;+ move(): void&lt;br&gt;+ turnLeft(): void&lt;br&gt;+ turnRight(): void&lt;br&gt;+ getPositionX(): double&lt;br&gt;+ getPositionY(): double&lt;br&gt;+ setPositionX(x: double): void&lt;br&gt;+ setPositionY(y: double): void&lt;br&gt;+ speedFactor(): double {abstract}&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="vehicle">
+          <mxGeometry x="0" y="126" width="300" height="228" as="geometry" />
+        </mxCell>
+        <mxCell id="movable" value="&lt;span style=&quot;font-size:11px&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Movable&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#f5efff;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1690" y="750" width="190" height="108" as="geometry" />
+        </mxCell>
+        <mxCell id="movable-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ move(): void&lt;br&gt;+ turnLeft(): void&lt;br&gt;+ turnRight(): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="movable">
+          <mxGeometry x="0" y="42" width="190" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="turbo" value="&lt;span style=&quot;font-size:11px&quot;&gt;«interface»&lt;/span&gt;&lt;br&gt;&lt;b&gt;Turbo&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=42;horizontal=1;collapsible=0;fillColor=#f5efff;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="1130" width="270" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="turbo-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ setTurboOn(): void&lt;br&gt;+ setTurboOff(): void&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="turbo">
+          <mxGeometry x="0" y="42" width="270" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="saab" value="&lt;b&gt;Saab95&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#e8f5e9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1210" y="1320" width="240" height="126" as="geometry" />
+        </mxCell>
+        <mxCell id="saab-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ turboOn: boolean&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="saab">
+          <mxGeometry x="0" y="30" width="240" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="saab-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ setTurboOn(): void&lt;br&gt;+ setTurboOff(): void&lt;br&gt;+ speedFactor(): double&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="saab">
+          <mxGeometry x="0" y="60" width="240" height="66" as="geometry" />
+        </mxCell>
+        <mxCell id="volvo" value="&lt;b&gt;Volvo240&lt;/b&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;shape=swimlane;startSize=30;horizontal=1;collapsible=0;fillColor=#e8f5e9;swimlaneFillColor=#ffffff;align=center;verticalAlign=middle;fontStyle=0;" vertex="1" parent="1">
+          <mxGeometry x="1550" y="1320" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="volvo-attrs" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ trimFactor: double {readOnly}&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="volvo">
+          <mxGeometry x="0" y="30" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="volvo-ops" value="&lt;div style=&quot;font-family:monospace;font-size:12px;line-height:18px&quot;&gt;+ speedFactor(): double&lt;/div&gt;" style="html=1;whiteSpace=wrap;rounded=0;strokeColor=#334155;fontColor=#172033;fontSize=12;fillColor=#ffffff;align=left;verticalAlign=top;spacingLeft=8;spacingTop=4;overflow=hidden;" vertex="1" parent="volvo">
+          <mxGeometry x="0" y="60" width="250" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="app-view" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=0.12;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="app" target="view">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="210" />
+              <mxPoint x="180" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-ctrl" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=0.35;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="app" target="controller">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="740" y="230" />
+              <mxPoint x="580" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-model" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=0.8;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="app" target="model">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="850" y="230" />
+              <mxPoint x="1010" y="230" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-saab" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.4;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="app" target="saab">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="170" />
+              <mxPoint x="1900" y="170" />
+              <mxPoint x="1900" y="1540" />
+              <mxPoint x="1330" y="1540" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="app-volvo" value="creates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="app" target="volvo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="190" />
+              <mxPoint x="1850" y="190" />
+              <mxPoint x="1850" y="1400" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="view-ctrl" value="commands" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="view" target="controller">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="view-draw" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;startArrow=diamond;startFill=1;endArrow=none;startSize=12;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="view" target="draw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl-model" value="delegates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;exitX=1;exitY=0.35;exitDx=0;exitDy=0;entryX=0;entryY=0.27;entryDx=0;entryDy=0;" edge="1" parent="1" source="controller" target="model">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ctrl-timer" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;startArrow=diamond;startFill=1;endArrow=none;startSize=12;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="controller" target="timer">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="timer-model" value="tick()" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.94;entryDx=0;entryDy=0;" edge="1" parent="1" source="timer" target="model">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="780" y="790" />
+              <mxPoint x="780" y="645" />
+              <mxPoint x="830" y="645" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="model-collision" value="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;startArrow=diamond;startFill=1;endArrow=none;startSize=12;exitX=1;exitY=0.2;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="model" target="collision">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model-updater" value="notifies" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="model" target="updater">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model-vehicle" value="0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;exitX=1;exitY=0.6;exitDx=0;exitDy=0;entryX=0;entryY=0.13;entryDx=0;entryDy=0;" edge="1" parent="1" source="model" target="vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1250" y="520" />
+              <mxPoint x="1250" y="800" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="collision-vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=0.6;exitY=1;exitDx=0;exitDy=0;entryX=0.6;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="collision" target="vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="draw-updater" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=block;endFill=0;dashed=1;endSize=13;exitX=1;exitY=0.15;exitDx=0;exitDy=0;entryX=0;entryY=0.35;entryDx=0;entryDy=0;" edge="1" parent="1" source="draw" target="updater">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="385" y="710" />
+              <mxPoint x="790" y="710" />
+              <mxPoint x="790" y="785" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="draw-vehicle" value="0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;exitX=1;exitY=0.82;exitDx=0;exitDy=0;entryX=0;entryY=0.8;entryDx=0;entryDy=0;" edge="1" parent="1" source="draw" target="vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="1030" />
+              <mxPoint x="1260" y="1030" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="updater-vehicle" value="parameter" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" edge="1" parent="1" source="updater" target="vehicle">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="vehicle-movable" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=block;endFill=0;dashed=1;endSize=13;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;" edge="1" parent="1" source="vehicle" target="movable">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="model-turbo" value="capability" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=open;endFill=0;dashed=1;exitX=1;exitY=0.91;exitDx=0;exitDy=0;entryX=1;entryY=0.4;entryDx=0;entryDy=0;" edge="1" parent="1" source="model" target="turbo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1200" y="670" />
+              <mxPoint x="1200" y="1170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="saab-turbo" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=block;endFill=0;dashed=1;endSize=13;exitX=0;exitY=0.35;exitDx=0;exitDy=0;entryX=1;entryY=0.7;entryDx=0;entryDy=0;" edge="1" parent="1" source="saab" target="turbo">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="1350" />
+              <mxPoint x="1160" y="1200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="saab-vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.27;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="saab" target="vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1330" y="1280" />
+              <mxPoint x="1400" y="1280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="volvo-vehicle" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.5;labelBackgroundColor=#ffffff;fontColor=#334155;fontSize=11;endArrow=block;endFill=0;endSize=13;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.73;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="volvo" target="vehicle">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1675" y="1280" />
+              <mxPoint x="1540" y="1280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend" value="&lt;b&gt;Legend&lt;/b&gt; &amp;nbsp; solid arrow: association &amp;nbsp; | &amp;nbsp; dashed open arrow: usage &amp;nbsp; | &amp;nbsp; hollow triangle: generalisation (solid) / realisation (dashed) &amp;nbsp; | &amp;nbsp; filled diamond: composition" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1600" width="1770" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="note" value="&lt;b&gt;Study assumptions:&lt;/b&gt; Controller retains the Swing timer only as a scheduling mechanism; Model owns movement and collision logic. One PositionUpdater callback is retained for Task 2; multiple listeners can be considered in Task 3. Application wires the objects; View owns image loading. The diagram describes a possible design, not existing Java code." style="rounded=1;html=1;whiteSpace=wrap;fillColor=#fff9e8;strokeColor=#c9a754;align=left;spacing=10;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1660" width="1770" height="70" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
