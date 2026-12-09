@@ -3,22 +3,19 @@ import java.awt.image.BufferedImage;
 import java.io.IOException;
 import javax.imageio.ImageIO;
 import javax.swing.*;
+import java.util.Map;
+import java.util.HashMap;
 
 // This panel represents the animated part of the view with the car images.
 
-public class DrawPanel extends JPanel {
+public class DrawPanel extends JPanel implements PositionUpdater {
     // Just a single image, TODO: Generalize
     BufferedImage volvoImage;
-    // To keep track of a single car's position
-    Point volvoPoint = new Point();
+    BufferedImage saab95Image;
 
-    // TODO: Make this general for all cars
-    void moveit(int x, int y) {
-        volvoPoint.x = x;
-        volvoPoint.y = y;
-    }
+    private Map<Vehicle,BufferedImage> carImages = new HashMap<>();
+    private Map<Vehicle, Point> carPositions = new HashMap<>();
 
-    // Initializes the panel and reads the images
     public DrawPanel(int x, int y) {
         this.setDoubleBuffered(true);
         this.setPreferredSize(new Dimension(x, y));
@@ -29,10 +26,19 @@ public class DrawPanel extends JPanel {
             // everything is in the same folder.
             // volvoImage = ImageIO.read(new File("Volvo240.jpg"));
             volvoImage = ImageIO.read(DrawPanel.class.getResourceAsStream("pics/Volvo240.jpg"));
+            saab95Image = ImageIO.read(DrawPanel.class.getResourceAsStream("pics/Saab95.jpg"));
+
         } catch (IOException ex)
         {
             ex.printStackTrace();
         }
+    }
+
+    public void addCar(Vehicle car,BufferedImage image){
+        carImages.put(car,image);
+        int x = (int) Math.round(car.getPositionX());
+        int y = (int) Math.round(car.getPositionY());
+        carPositions.put(car,new Point(x,y));
     }
 
     // This method is called each time the panel updates/refreshes/repaints itself
@@ -40,6 +46,20 @@ public class DrawPanel extends JPanel {
     @Override
     protected void paintComponent(Graphics g) {
         super.paintComponent(g);
-        g.drawImage(volvoImage, volvoPoint.x, volvoPoint.y, null); // see javadoc for more info on the parameters
+        for (Vehicle car : carImages.keySet()) {
+            BufferedImage image = carImages.get(car);
+            Point position = carPositions.get(car);
+
+            if (position != null) {
+                g.drawImage(image, position.x, position.y, null);
+            }
+        }
+    }
+
+    @Override
+    public void updatePosition(Vehicle car, int x, int y) {
+        carPositions.put(car,new Point(x,y));
+        repaint();
+
     }
 }
