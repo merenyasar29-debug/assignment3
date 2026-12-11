@@ -1,21 +1,21 @@
+import javax.swing.*;
+
 void main() {
     // Instance of this class
-    CarController cc = new CarController();
-    Saab95 saab95 = new Saab95();
-    Volvo240 volvo240 = new Volvo240();
-    saab95.setPositionX(200);
-    saab95.setPositionY(80);
-
-    // TODO uncomment, and adapt if necessary
-    cc.cars.add(volvo240);
-    cc.cars.add(saab95);
-
-
-
-    // Start a new view and send a reference to the controller
-    cc.frame = new CarView("CarSim 1.0", cc);
-    cc.frame.drawPanel.addCar(volvo240,cc.frame.drawPanel.volvoImage);
-    cc.frame.drawPanel.addCar(saab95,cc.frame.drawPanel.saab95Image);
-    cc.setPositionUpdater(cc.frame.drawPanel);
+    VehicleFactory SaabFactory = new SaabFactory() ;
+    VehicleFactory VolvoFactory = new VolvoFactory();
+    CarModel model = new CarModel(700, 500, SaabFactory);
+    CarController cc = new CarController(model);
+    Vehicle saab = SaabFactory.createVehicle();
+    Vehicle volvo = VolvoFactory.createVehicle();
+    model.addCar(saab);
+    model.addCar(volvo);
+    CarView frame = new CarView("CarView", cc);
+    saab.setPositionX(200);
+    saab.setPositionY(200);
+    // Start a new view and send a reference to the controlle
+    frame.drawPanel.addCar(volvo, frame.drawPanel.volvoImage);
+    frame.drawPanel.addCar(saab,frame.drawPanel.saab95Image);
+    model.addObserver(frame.drawPanel);
     cc.startTimer();
 }

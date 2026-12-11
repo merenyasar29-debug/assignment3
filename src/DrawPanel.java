@@ -62,4 +62,23 @@ public class DrawPanel extends JPanel implements PositionUpdater {
         repaint();
 
     }
+
+    @Override
+    public void carAdded(Vehicle vehicle) {
+        if (vehicle instanceof Saab95) {
+            addCar(vehicle, saab95Image);
+            repaint();
+        }
+        else if (vehicle instanceof Volvo240) {
+            addCar(vehicle, volvoImage);
+            repaint();
+        }
+    }
+
+    @Override
+    public void carRemoved(Vehicle vehicle) {
+        carImages.remove(vehicle);
+        carPositions.remove(vehicle);
+        repaint();
+    }
 }
